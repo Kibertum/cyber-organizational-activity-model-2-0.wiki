@@ -1,1 +1,3 @@
-Welcome to the cyber-organizational-activity-model wiki!
+Модель кибер-организационной деятельности (МКОД)
+
+
