@@ -1,12 +1,12 @@
 **Метамодель кибер-организационной деятельности (meta-model of cyber-organizational activity)**
 
-- [Глава 1](#Глава-1)
+- [Глава 1](#Oblast-primeneniya)
   * [Подглава 1](#Подглава-1)
   * [Подглава 1](#PodGlava-2)
 - [Глава 2](#Glava-2)
 
 
-# Глава 1
+# <a name="Oblast-primeneniya">Область применения
 
 
 ## Подглава 1
