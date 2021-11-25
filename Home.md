@@ -1,4 +1,4 @@
-Кибер-организационная деятельность (cyber-organizational activities)
+**Кибер-организационная деятельность (cyber-organizational activities)**
 
 - [Глава 1](#Глава-1)
   * [Подглава 1](#Подглава-1)
