@@ -1,6 +1,6 @@
 **Метамодель кибер-организационной деятельности (meta-model of cyber-organizational activity)**
 
-- [Глава 1](#Oblast-primeneniya)
+- [Область применения](#Oblast-primeneniya)
   * [Подглава 1](#Подглава-1)
   * [Подглава 1](#PodGlava-2)
 - [Глава 2](#Glava-2)
