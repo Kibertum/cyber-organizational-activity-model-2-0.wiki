@@ -1,7 +1,7 @@
 **Метамодель кибер-организационной деятельности (meta-model of cyber-organizational activity)**
 
 - [Область применения](#Oblast-primeneniya)
-- [Базовые модели](#Basivye-modely)
+- [Общая модель деятельности организации](#Basivye-modely)
 
 
 # <a name="Oblast-primeneniya">Область применения
